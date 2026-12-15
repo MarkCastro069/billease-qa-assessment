@@ -22,6 +22,7 @@ test/
   helpers/app.js          # restart/reset app, permissions, network on/off
   data/testData.js        # made-up test data only
 docs/
+  test-cases.xlsx         # 60 test cases with manual and automated results per platform
   bug-report.md           # 6 bugs, with platform, steps, expected/actual and evidence
   bug-evidence/           # screenshots referenced by the bug report
 ```
@@ -84,7 +85,7 @@ Failure screenshots are saved to `screenshots/`.
 
 ## What is automated
 
-35 automated checks covering 34 test cases (TC-SU-02 has an extra accessibility check). Full list with manual results: `docs/`.
+35 automated checks covering 34 test cases (TC-SU-02 has an extra accessibility check). Full list with manual and automated results per platform: [docs/test-cases.xlsx](docs/test-cases.xlsx).
 
 | Area | Automated cases |
 |---|---|
