@@ -140,7 +140,7 @@ This project was built with substantial help from Claude (Anthropic's AI assista
 - wrote the first draft of this README.
 
 My part:
-- Verify the manual test case that was created by Claude by running the tests in the mobile application,
-- Verify that all of the automation tests included is running as expected,
-- Verify that all the bugs indicated are true and has test documents (images),
-- Create the test case format for AI to fill out
+- Verified the manual test case that was created by Claude by by re-running the tests in the mobile application in a separate mobile (OnePlus 5),
+- Verified that all of the automation tests included is running as expected,
+- Verified that all the bugs indicated are true and has test documents (images),
+- Created the test case format for AI to fill out.
