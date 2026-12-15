@@ -105,6 +105,11 @@ Emulator `sdk_gphone64_x86_64`, Android 17, BillEase 4.73.2:
 - **30 passed**, **3 failed: all three are known bugs** (TC-LOG-19, TC-FP-09, TC-SU-02 accessibility). These tests check the *expected* behaviour, so they fail until the bugs are fixed. That is intended: a regression suite should keep flagging an open bug.
 - `@prod-request` tests (TC-FP-07, TC-FP-14): **passed** in a separate run.
 
+## Test run recordings
+
+- **Android:** [automated test run (Google Drive)](https://drive.google.com/file/d/1EFiW4Z1qWcDsfpLJFfd2KhXyhsj-zUju/view?usp=drive_link). One video per spec file (onboarding, Login, Forgot password, Sign up), recorded from the emulator with `npm run test:android:record`.
+- **iOS:** not recorded. See [iOS: what could not be completed](#ios-what-could-not-be-completed-and-why).
+
 ## Design decisions
 
 - **Safety guards for the production app.** `LoginPage.submit()` refuses to submit when both an identifier and a password are filled, and `SignUpPage.submit()` refuses to submit with consent ticked. A mistake in a test can't send credentials or create an account.
