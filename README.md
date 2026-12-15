@@ -138,5 +138,8 @@ This project was built with substantial help from Claude (Anthropic's AI assista
 - wrote the automation framework, page objects and specs, and ran and debugged them on the Android emulator,
 - wrote the first draft of this README.
 
-My part: <!-- describe what you reviewed, re-ran, changed or decided yourself -->
-
+My part:
+- Verify the manual test case that was created by Claude by running the tests in the mobile application,
+- Verify that all of the automation tests included is running as expected,
+- Verify that all the bugs indicated are true and has test documents (images),
+- Create the test case format for AI to fill out
