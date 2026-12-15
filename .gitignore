@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Logs and test output
+logs/
+*.log
+allure-results/
+allure-report/
+reports/
+screenshots/
+videos/
+
+# Environment and secrets
+.env
+.env.*
+
+# App binaries
+*.apk
+*.aab
+*.ipa
+*.app
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
